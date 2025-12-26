@@ -1,0 +1,10 @@
+{
+  "dir": "migrations",
+  "databaseUrl": {
+    "host": "${PGHOST}",
+    "port": "${PGPORT}",
+    "database": "${PGDATABASE}",
+    "user": "${PGUSER}",
+    "password": "${PGPASSWORD}"
+  }
+}
